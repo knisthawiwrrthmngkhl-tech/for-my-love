@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ถึงแฟนของเค้า 🤍</title>
+
+<style>
+body{
+    margin:0;
+    font-family: sans-serif;
+    background: linear-gradient(135deg,#ffd6e7,#fff0f5);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.card{
+    background:white;
+    width:90%;
+    max-width:400px;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    animation: fadeIn 1s ease;
+}
+
+h1{
+    color:#ff4f8b;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:25px;
+    font-size:16px;
+    margin:10px;
+    cursor:pointer;
+}
+
+.btnMusic{
+    background:#ff4f8b;
+    color:white;
+}
+
+.btnYes{
+    background:#4CAF50;
+    color:white;
+}
+
+.btnNo{
+    background:#f44336;
+    color:white;
+}
+
+#result{
+    margin-top:15px;
+    font-weight:bold;
+}
+
+#photo{
+    width:100%;
+    margin-top:15px;
+    border-radius:15px;
+    display:none;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>ถึงแฟนและหนูน้อยของเค้า 🤍</h1>
+    <p>
+        เค้าขอโทษที่ทำให้แฟนเสียใจ  
+        ทำให้หนูน้อยของเค้าเศร้า หงอย เบื่อ  
+        เค้าผิดเอง เค้าไม่อยากเสียแฟนไปเลย  
+        เค้าอยากปรับความเข้าใจกับแฟนนะ 🤍
+    </p>
+
+    <button class="btnMusic" onclick="playMusic()">เริ่มเพลง 🎵</button><br>
+
+    <button class="btnYes" onclick="forgive()">ให้อภัยเค้า 💖</button>
+    <button class="btnNo" onclick="noForgive()">ยังไม่ให้อภัย 😢</button>
+
+    <div id="result"></div>
+
+    <img id="photo" src="photo.png" alt="รูปของเรา">
+
+    <audio id="bgm" src="music.mp3"></audio>
+</div>
+
+<script>
+function playMusic(){
+    document.getElementById("bgm").play();
+}
+
+function forgive(){
+    document.getElementById("result").innerHTML =
+    "ขอบคุณแฟนตัวน้อยของเค้ามาก ๆ 🤍 เค้าจะดูแลแฟนให้ดีที่สุด จุ๊ฟ ๆ 💋";
+    document.getElementById("photo").style.display = "block";
+}
+
+function noForgive(){
+    document.getElementById("result").innerHTML =
+    "😭 เค้าผิด เค้าขอโทษจริง ๆ เค้าจะรอจนกว่าแฟนจะพร้อมนะ";
+}
+</script>
+
+</body>
+</html>
